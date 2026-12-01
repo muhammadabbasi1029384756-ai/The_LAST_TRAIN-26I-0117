@@ -1,0 +1,35 @@
++====================================================================+
+|              THE LAST TRAIN  -  FINAL SESSION REPORT               |
++====================================================================+
+|   Outcome : VICTORY                                                |
+|   Reason  : Mission completed.                                     |
++--------------------------------------------------------------------+
+| RESOURCES                                                          |
+|   Score    [##############################]  520 / 520             |
+|   Energy   [##............................]    7 / 100             |
+|   Time     [..............................]    2 / 100             |
++--------------------------------------------------------------------+
+| OBJECTIVES                        ROOM     STATUS           POINTS |
+|   Master Key collected            F1-R2    [X] done            +10 |
+|   Clue digit 4 found              F3-R2    [X] done            +10 |
+|   Clue digit 2 found              F4-R3    [X] done            +10 |
+|   Clue digit 7 found              F5-R1    [X] done            +10 |
+|   Cabinet unlocked (427)          F5-R1    [X] done            +30 |
+|   Train Key acquired              F5-R1    [X] done            +10 |
+|   Fuse collected                  F3-R2    [X] done                |
+|   Fuse installed at panel         F3-R4    [X] done            +20 |
+|   Lift Pass collected             F3-R4    [X] done            +20 |
+|   Lift 2 restored                 F2/4/5   [X] done                |
+|   Passenger rescued               F4-R1    [X] done           +100 |
+|   Cat Carrier collected           F5-R3    [X] done                |
+|   Cat secured                     F3-R3    [X] done           +100 |
+|   Train prepared, boarded         F5-R2    [X] done           +100 |
+|   Full mission victory bonus      -        [X] done           +100 |
+|                                              TOTAL SCORE       520 |
++--------------------------------------------------------------------+
+| SESSION AUDIT                                                      |
+|   Objectives completed : 14 / 14                                   |
+|   Commands issued      : 47                                        |
+|   Commands accepted    : 47                                        |
+|   Commands rejected    : 0                                         |
++====================================================================+

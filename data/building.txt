@@ -13,7 +13,7 @@ S2---|  +-----------+-----------+-----------+-----------+          .
      |  |           |           |    \      |           |          
 S1---|  +-----------+-----------+-----------+-----------+          
      |  | F1-R1     W F1-R2    L1 F1-R3     D F1-R4     |          
-     |  |           |    <      |           |     )     |         
+     |  |           |    <      |           |   )   )   |         
      |  +-----------+-----------+-----------+-----------+        
 
 D = Ordinary door
@@ -29,7 +29,7 @@ LIFT 2 = Lift 2 (Floors 2, 4 and 5)
 OBJECTS:
 
 < = Master Key 
-) = Energy Packs 
+) = Energy Packs (two in F1-R4)
 \ = Emergency Toolkit 
 4 = Clue Digit 4 
 * = Fuse 

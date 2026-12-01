@@ -1,0 +1,59 @@
+# ==========================================
+#  THE LAST TRAIN - SAVED GAME STATE
+#  Lines starting with # are ignored.
+# ==========================================
+
+[PLAYER]
+LOCATION        = F3-R4
+ENERGY          = 44
+TIME            = 26
+SCORE           = 180
+EMERGENCY_TRIPS = 1
+
+[INVENTORY]
+COUNT = 4
+ITEMS = $ @ < (
+#   $  Emergency Access Card
+#   @  Cat Carrier
+#   <  Master Key
+#   (  Lift Pass
+
+[OBJECTIVES]
+MASTER_KEY      = YES
+CLUE_4          = YES
+CLUE_2          = YES
+CLUE_7          = YES
+CABINET         = NO
+TRAIN_KEY       = NO
+FUSE_COLLECTED  = YES
+FUSE_INSTALLED  = YES
+LIFT_PASS       = YES
+LIFT2_ACTIVE    = YES
+PASSENGER       = YES
+CAT_CARRIER     = YES
+CAT_SECURED     = NO
+TRAIN_PREPARED  = NO
+MISSION_WON     = NO
+MISSION_FAILED  = NO
+
+[ROOMS]
+F1-R1 = NONE
+F1-R2 = NONE
+F1-R3 = NONE
+F1-R4 = ) )
+F2-R1 = NONE
+F2-R2 = NONE
+F2-R3 = \
+F2-R4 = NONE
+F3-R1 = NONE
+F3-R2 = 4
+F3-R3 = ~
+F3-R4 = ;
+F4-R1 = NONE
+F4-R2 = NONE
+F4-R3 = 2
+F4-R4 = NONE
+F5-R1 = 7 ^
+F5-R2 = NONE
+F5-R3 = NONE
+F5-R4 = NONE
